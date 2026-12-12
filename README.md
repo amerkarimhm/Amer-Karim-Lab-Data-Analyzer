@@ -6,8 +6,8 @@ errors. Every number on the page comes from `lib.js`, the file the test suite ru
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-Lab-Data-Analyzer/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Lab-Data-Analyzer
+- Live page: https://amerkarimhm.github.io/Amer-Karim-Lab-Data-Analyzer/
+- Source: https://github.com/amerkarimhm/Amer-Karim-Lab-Data-Analyzer
 
 ## Worked examples the tests assert
 
